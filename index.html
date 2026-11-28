@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10151d">
+  <title>Змейка — Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <a class="logo" href="#" aria-label="Змейка">
+        <span class="logo-icon">✳</span>
+        <span>snake<span class="logo-dot">.</span></span>
+      </a>
+      <div class="best-score">
+        <span class="best-label">РЕКОРД</span>
+        <span id="bestScore">0</span>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div>
+        <div class="eyebrow"><span class="status-dot"></span> ARCADE GAME</div>
+        <h1>Змейка<span>.</span></h1>
+        <p>Собирай еду, расти и побей свой рекорд.</p>
+      </div>
+    </section>
+
+    <section class="scoreboard">
+      <div class="score-card">
+        <span class="score-label">ТВОЙ СЧЁТ</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="score-card">
+        <span class="score-label">СКОРОСТЬ</span>
+        <strong id="speed">1.0x</strong>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="gameCanvas" width="600" height="500"
+        aria-label="Игровое поле змейки"></canvas>
+
+      <div class="overlay" id="overlay">
+        <div class="overlay-content">
+          <div class="overlay-icon" id="overlayIcon">🐍</div>
+          <h2 id="overlayTitle">Готов играть?</h2>
+          <p id="overlayText">Собирай яблоки и не врезайся в стены!</p>
+          <button class="primary-button" id="startButton">Начать игру <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-actions">
+      <button class="secondary-button" id="pauseButton" disabled>
+        <span>Ⅱ</span> Пауза
+      </button>
+      <button class="secondary-button" id="restartButton">
+        <span>↻</span> Заново
+      </button>
+    </section>
+
+    <section class="mobile-controls" aria-label="Управление">
+      <button class="control up" data-direction="up" aria-label="Вверх">↑</button>
+      <div class="control-row">
+        <button class="control" data-direction="left" aria-label="Влево">←</button>
+        <button class="control down" data-direction="down" aria-label="Вниз">↓</button>
+        <button class="control" data-direction="right" aria-label="Вправо">→</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>УПРАВЛЕНИЕ: <b>СТРЕЛКИ</b> / <b>W A S D</b></span>
+      <span>СОБИРАЙ. РАСТИ. ПОБЕЖДАЙ.</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
